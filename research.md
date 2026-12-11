@@ -67,32 +67,6 @@ This paper examines how frictions encountered during the <i>initial</i> home-pur
 </ul>
 <div style="margin-bottom: 0em;margin-top: 0em;">ㅤ</div>
 
-<!--- PAPER 1 -->
-<ul>
-  <li>
-   <div style="margin-bottom: 1em;margin-top: 1em">
-<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4714155" style="font-weight: 700">Retail Apocalypse and the Incidence of Loss: Landlord Financial Distress and Tenant Closures</a> (with Dayin Zhang). Revise and resubmit at <b><i>Real Estate Economics</i></b>
-   </div>
-       <div style="margin-left: 1.5em;margin-bottom: 1em;margin-top: 1em;font-size: 0.9em"> 
- <details>
-   <summary><span style="font-family: Helvetica, Arial, sans-serif;font-weight: 700">Abstract</span></summary>
-  <div style="margin-left: 1em;text-align: justify;">
-This paper examines how negative retail demand shocks are shared between commercial landlords and tenants, and how eviction protections shift this burden. Exploiting plausibly exogenous regional variation in the summer 2020 spread of COVID-19, instrumented by rainfall during Black Lives Matter (BLM) protests, we show that adverse retail demand shocks transmit to landlords and their lenders through higher delinquency and foreclosure rates on retail mortgages, driven by a collapse in property income rather than by falling collateral values. Store visits fall by similar amounts regardless of the local eviction regime, but the closures that follow diverge sharply: where landlords retain the option to re-tenant, smaller in-line tenants exit, consistent with landlords cutting weaker renters to restore cash flow. Where eviction protections are in place, small retailers are shielded and losses remain on leveraged landlords' balance sheets.
- </div>
- </details>
- </div>   
-  </li>
- <ul>
-  <li>
-        <div style="margin-bottom: 0.5em;margin-top: 0.5em;">
-         Presentations 2026: AREUEA National Conference<sup>*</sup>; 2022: AREUEA-ASSA Conference<sup>*</sup> <br> (*: presentation by coauthor) 
-        </div>
-      </li>
-    </ul>
-</ul>
-
-<div style="margin-bottom: 0em;margin-top: 0em;">ㅤ</div>
-
 <!--- PAPER 2 -->
 <ul>
   <li>
@@ -137,6 +111,32 @@ We study the effect of uneven nonbank mortgage expansion on localized housing ma
 <div style="margin-bottom: 0.0em;margin-top: 0em;">ㅤ</div>
 
 #### _Peer-Reviewed Journal_
+
+<!--- PAPER 1 -->
+<ul>
+  <li>
+   <div style="margin-bottom: 1em;margin-top: 1em">
+<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4714155" style="font-weight: 700">Retail Apocalypse and the Incidence of Loss: Landlord Financial Distress and Tenant Closures</a> (with Dayin Zhang). Forthcoming. <b><i>Real Estate Economics</i></b>
+   </div>
+       <div style="margin-left: 1.5em;margin-bottom: 1em;margin-top: 1em;font-size: 0.9em"> 
+ <details>
+   <summary><span style="font-family: Helvetica, Arial, sans-serif;font-weight: 700">Abstract</span></summary>
+  <div style="margin-left: 1em;text-align: justify;">
+This paper examines how negative retail demand shocks are shared between commercial landlords and tenants, and how eviction protections shift this burden. Exploiting plausibly exogenous regional variation in the summer 2020 spread of COVID-19, instrumented by rainfall during Black Lives Matter (BLM) protests, we show that adverse retail demand shocks transmit to landlords and their lenders through higher delinquency and foreclosure rates on retail mortgages, driven by a collapse in property income rather than by falling collateral values. Store visits fall by similar amounts regardless of the local eviction regime, but the closures that follow diverge sharply: where landlords retain the option to re-tenant, smaller in-line tenants exit, consistent with landlords cutting weaker renters to restore cash flow. Where eviction protections are in place, small retailers are shielded and losses remain on leveraged landlords' balance sheets.
+ </div>
+ </details>
+ </div>   
+  </li>
+ <ul>
+  <li>
+        <div style="margin-bottom: 0.5em;margin-top: 0.5em;">
+         Presentations 2026: AREUEA National Conference<sup>*</sup>; 2022: AREUEA-ASSA Conference<sup>*</sup> <br> (*: presentation by coauthor) 
+        </div>
+      </li>
+    </ul>
+</ul>
+
+<div style="margin-bottom: 0em;margin-top: 0em;">ㅤ</div>
 
 <ul>
  <li>
